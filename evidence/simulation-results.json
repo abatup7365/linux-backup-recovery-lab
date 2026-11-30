@@ -1,0 +1,7 @@
+{
+  "exercise": "local fictional-data simulation; not cloud or offsite protection",
+  "checks_passed": 6,
+  "real_files_used": false,
+  "uploads": 0,
+  "credentials": "ephemeral; deleted with temporary fixtures"
+}
